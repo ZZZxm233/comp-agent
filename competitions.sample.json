@@ -1,0 +1,52 @@
+[
+  {
+    "name": "挑战杯院内选拔赛",
+    "category": "创新创业",
+    "level": "校级",
+    "reg_start": "2026-11-09",
+    "reg_end": "2026-12-10",
+    "url": "https://rjxy.hfut.edu.cn/info/1015/3757.htm",
+    "team": "≤8 人，需高级职称教师推荐",
+    "note": "第二十届，材料报送截止 12/10"
+  },
+  {
+    "name": "蓝桥杯省赛",
+    "category": "程序设计",
+    "level": "国家级",
+    "reg_start": "2026-10-08",
+    "reg_end": "2026-12-18",
+    "url": "https://dasai.lanqiao.cn",
+    "team": "个人赛",
+    "note": "合工大是 211，只能报大学 A 组；报名费 300 元；省赛在 2027 年 4 月"
+  },
+  {
+    "name": "数学建模国赛",
+    "category": "数学",
+    "level": "国家级",
+    "reg_start": null,
+    "reg_end": null,
+    "url": "https://www.mcm.edu.cn",
+    "team": "3 人一组",
+    "note": "通常 9 月举办，具体时间待官方通知（这条用来测试日期缺失）"
+  },
+  {
+    "name": "中国计算机设计大赛",
+    "category": "学科竞赛",
+    "level": "国家级",
+    "reg_start": "2026-03-10",
+    "reg_end": "2026-04-05",
+    "url": "https://2026.jsjds.com.cn",
+    "team": "2-9 人，需 1-2 名指导老师",
+    "note": "这条已过期，用来测试灰色显示和排序"
+  },
+  {
+    "name": "全国大学生英语竞赛（NECCS）",
+    "category": "英语",
+    "level": "国家级",
+    "reg_start": null,
+    "reg_end": "2027-03-15",
+    "url": "https://www.chinaneccs.cn",
+    "team": "个人赛",
+    "note": "这条故意写得很长很长很长，用来测试界面上的长文本会不会撑破布局、换行是否正常、卡片高度会不会乱掉"
+  }
+]

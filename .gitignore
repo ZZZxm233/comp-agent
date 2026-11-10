@@ -1,0 +1,17 @@
+# 密钥，绝对不能传
+key.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 抓取和抽取的中间产物（体积大，可重新生成）
+raw_items.json
+parsed.json
